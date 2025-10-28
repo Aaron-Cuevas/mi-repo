@@ -1,0 +1,11 @@
+name: Solicitud de mejora
+description: Propón una nueva funcionalidad
+title: "[FEATURE] Título corto"
+labels: ["enhancement"]
+body:
+  - type: textarea
+    attributes:
+      label: Descripción
+  - type: textarea
+    attributes:
+      label: Justificación

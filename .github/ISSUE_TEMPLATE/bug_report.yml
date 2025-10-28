@@ -1,0 +1,14 @@
+name: Reporte de bug
+description: Describe un error reproducible
+title: "[BUG] Título corto"
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: Descripción
+  - type: textarea
+    attributes:
+      label: Pasos para reproducir
+  - type: input
+    attributes:
+      label: Sistema (OS/Python)

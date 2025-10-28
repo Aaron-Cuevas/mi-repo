@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Si usas este repositorio, por favor cítalo.
+title: "Entorno de Análisis de Datos en macOS — Starter Pro"
+authors:
+  - family-names: "Autor"
+    given-names: "Tu"
+license: MIT
+version: "1.0.0"
+date-released: "2025-10-27"
+repository-code: "https://github.com/usuario/repo"

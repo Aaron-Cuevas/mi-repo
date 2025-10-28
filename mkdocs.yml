@@ -1,0 +1,16 @@
+site_name: Entorno macOS Analítica de Datos — Starter Pro
+theme:
+  name: material
+  language: es
+nav:
+  - Inicio: README.md
+  - Guía:
+      - Preparación: docs/00_PREPARACION.md
+      - Instalación: docs/01_INSTALACION.md
+      - Python y Jupyter: docs/02_PYTHON_ENTORNO.md
+      - Git: docs/03_GIT_CONFIG.md
+      - Publicar: docs/04_PUBLICAR_EN_GITHUB.md
+markdown_extensions:
+  - tables
+  - admonition
+  - toc
